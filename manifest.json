@@ -1,0 +1,70 @@
+{
+  "id": "io.github.optimatrix0.nuvemsonora",
+  "name": "NuvemSonora",
+  "version": "0.1.0",
+  "versionCode": 1,
+  "apiVersion": 1,
+  "author": "optimatrix0",
+  "description": "Integração experimental para bibliotecas musicais pessoais armazenadas no MEGA.",
+  "homepage": "https://optimatrix0.github.io/Nuven-sonora/",
+  "main": "main.js",
+  "category": "playback",
+  "tags": ["mega", "cloud", "streaming", "downloads", "pt-br"],
+  "changelog": "Estrutura inicial. Integração com a conta MEGA ainda não implementada.",
+  "actions": [
+    {
+      "name": "audio.source",
+      "why": "Reproduzir músicas da biblioteca pessoal no MEGA."
+    },
+    {
+      "name": "download.source",
+      "why": "Oferecer downloads de faixas da biblioteca pessoal do MEGA."
+    },
+    {
+      "name": "settings.page",
+      "why": "Exibir o estado da integração e as opções da extensão."
+    },
+    {
+      "name": "storage",
+      "why": "Guardar preferências locais não sensíveis da extensão."
+    }
+  ],
+  "settings": [
+    {
+      "key": "integration_status",
+      "type": "text",
+      "label": "Estado da integração",
+      "description": "A conexão nativa com o SDK oficial do MEGA ainda está em desenvolvimento.",
+      "default": "Aguardando suporte do host Revera"
+    },
+    {
+      "key": "refresh_library",
+      "type": "button",
+      "label": "Atualizar biblioteca",
+      "description": "Será habilitado quando a integração nativa estiver disponível."
+    }
+  ],
+  "translations": {
+    "pt-BR": {
+      "name": "NuvemSonora",
+      "description": "Integração experimental para bibliotecas musicais pessoais armazenadas no MEGA.",
+      "changelog": "Estrutura inicial. Integração com a conta MEGA ainda não implementada.",
+      "actions": {
+        "audio.source": "Reproduzir músicas da biblioteca pessoal no MEGA.",
+        "download.source": "Oferecer downloads de faixas da biblioteca pessoal do MEGA.",
+        "settings.page": "Exibir o estado da integração e as opções da extensão.",
+        "storage": "Guardar preferências locais não sensíveis da extensão."
+      },
+      "settings": {
+        "integration_status": {
+          "label": "Estado da integração",
+          "description": "A conexão nativa com o SDK oficial do MEGA ainda está em desenvolvimento."
+        },
+        "refresh_library": {
+          "label": "Atualizar biblioteca",
+          "description": "Será habilitado quando a integração nativa estiver disponível."
+        }
+      }
+    }
+  }
+}
